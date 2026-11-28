@@ -17,6 +17,10 @@
 #define L_CYR_S      6
 #define L_CYR        1
 #define L_FN_C       7
+#define L_EMOJI      8
+
+/* Макроси текстових смайликів (scripts/gen_kaomoji.py) */
+#include "kaomoji.dtsi"
 
 / {
     behaviors {
@@ -131,6 +135,20 @@
 
     };
 
+    /* Шар KAOMOJI: одночасно ⌫+Tab (лівий тхамб 43+44) -> one-shot шар,
+     * наступна клавіша друкує смайлик. Лише на GRAPH: макроси шлють ASCII
+     * під US-розкладку ОС і Ctrl+Shift+U для решти (IBus/GTK). 2026-11-28. */
+    combos {
+        compatible = "zmk,combos";
+        combo_kaomoji {
+            timeout-ms = <40>;
+            require-prior-idle-ms = <150>;
+            key-positions = <43 44>;
+            layers = <L_GRAPH>;
+            bindings = <&sl L_EMOJI>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
@@ -211,6 +229,13 @@
                 /* дім */ &to L_CYR  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &lang_lat
                 /* низ */ &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
                 /* тхамби */ &trans  &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+
+        layer_emoji {
+            display-name = "KAOMOJI";
+            bindings = <
+#include "kaomoji_layer.dtsi"
             >;
         };
     };

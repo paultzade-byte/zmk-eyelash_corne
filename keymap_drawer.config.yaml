@@ -117,6 +117,48 @@ parse_config:
     type: trans
 
   raw_binding_map:
+    # >>> kaomoji (gen_kaomoji.py)
+    "&km_geek_gear": "⚙"
+    "&km_hug": "(づ｡◕‿‿◕｡)づ"
+    "&km_joy": "٩(◕‿◕)۶"
+    "&km_sparkle": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧"
+    "&km_flower": "(◕‿◕✿)"
+    "&km_love": "♥‿♥"
+    "&km_tears": "ಥ_ಥ"
+    "&km_rage_flip": "(ノಠ益ಠ)ノ彡┻━┻"
+    "&km_unflip": "┬─┬ノ( º _ ºノ)"
+    "&km_sob": "(╥﹏╥)"
+    "&km_pout": "(｡•́︿•̀｡)"
+    "&km_geek_radiation": "☢"
+    "&km_geek_swords": "⚔"
+    "&km_lenny": "( ͡° ͜ʖ ͡°)"
+    "&km_bear": "ʕ•ᴥ•ʔ"
+    "&km_shrug": "¯\\_(ツ)_/¯"
+    "&km_smug": "(¬‿¬)"
+    "&km_blush": "(*^‿^*)"
+    "&km_whatever": "┐(´д`)┌"
+    "&km_flip": "(╯°□°)╯︵ ┻━┻"
+    "&km_disapprove": "ಠ_ಠ"
+    "&km_wtf": "(⊙_☉)"
+    "&km_meh": "(￣ー￣)"
+    "&km_geek_biohazard": "☣"
+    "&km_geek_comet": "☄"
+    "&km_pet": "(ᵔᴥᵔ)"
+    "&km_point_r": "(☞ﾟヮﾟ)☞"
+    "&km_point_l": "☜(ﾟヮﾟ☜)"
+    "&km_give": "༼ つ ◕_◕ ༽つ"
+    "&km_flex": "ᕦ(ò_óˇ)ᕤ"
+    "&km_shrug2": "¯\\(°_o)/¯"
+    "&km_fight": "(ง'̀-'́)ง"
+    "&km_cool": "(⌐■_■)"
+    "&km_dance": "~(˘▾˘~)"
+    "&km_stare": "ʘ‿ʘ"
+    "&km_geek_alembic": "⚗"
+    "&km_geek_benzene": "⌬"
+    "&km_geek_play": "⏵"
+    "&km_geek_lan": "🖧"
+    "&km_geek_retro_pc": "🖳"
+    # <<< kaomoji
     # Layers
     "&ltq 1 BACKSPACE":
       tap:  $$mdi:backspace$$
