@@ -4,7 +4,7 @@
         /* ⚙ */
         km_geek_gear: km_geek_gear {
             compatible = "zmk,behavior-macro";
-            display-name = "geek_gear";
+            display-name = "km: ⚙";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -19,7 +19,7 @@
         /* (づ｡◕‿‿◕｡)づ */
         km_hug: km_hug {
             compatible = "zmk,behavior-macro";
-            display-name = "hug";
+            display-name = "km: (づ｡◕‿‿◕｡)づ";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -71,7 +71,7 @@
         /* ٩(◕‿◕)۶ */
         km_joy: km_joy {
             compatible = "zmk,behavior-macro";
-            display-name = "joy";
+            display-name = "km: ٩(◕‿◕)۶";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -108,7 +108,7 @@
         /* (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧ */
         km_sparkle: km_sparkle {
             compatible = "zmk,behavior-macro";
-            display-name = "sparkle";
+            display-name = "km: (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -162,7 +162,7 @@
         /* (◕‿◕✿) */
         km_flower: km_flower {
             compatible = "zmk,behavior-macro";
-            display-name = "flower";
+            display-name = "km: (◕‿◕✿)";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -194,7 +194,7 @@
         /* ♥‿♥ */
         km_love: km_love {
             compatible = "zmk,behavior-macro";
-            display-name = "love";
+            display-name = "km: ♥‿♥";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -219,7 +219,7 @@
         /* ಥ_ಥ */
         km_tears: km_tears {
             compatible = "zmk,behavior-macro";
-            display-name = "tears";
+            display-name = "km: ಥ_ಥ";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -240,7 +240,7 @@
         /* (ノಠ益ಠ)ノ彡┻━┻ */
         km_rage_flip: km_rage_flip {
             compatible = "zmk,behavior-macro";
-            display-name = "rage_flip";
+            display-name = "km: (ノಠ益ಠ)ノ彡┻━┻";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -297,7 +297,7 @@
         /* ┬─┬ノ( º _ ºノ) */
         km_unflip: km_unflip {
             compatible = "zmk,behavior-macro";
-            display-name = "unflip";
+            display-name = "km: ┬─┬ノ( º _ ºノ)";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -348,7 +348,7 @@
         /* (╥﹏╥) */
         km_sob: km_sob {
             compatible = "zmk,behavior-macro";
-            display-name = "sob";
+            display-name = "km: (╥﹏╥)";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -375,7 +375,7 @@
         /* (｡•́︿•̀｡) */
         km_pout: km_pout {
             compatible = "zmk,behavior-macro";
-            display-name = "pout";
+            display-name = "km: (｡•́︿•̀｡)";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -422,7 +422,7 @@
         /* ☢ */
         km_geek_radiation: km_geek_radiation {
             compatible = "zmk,behavior-macro";
-            display-name = "geek_radiation";
+            display-name = "km: ☢";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -437,7 +437,7 @@
         /* ⚔ */
         km_geek_swords: km_geek_swords {
             compatible = "zmk,behavior-macro";
-            display-name = "geek_swords";
+            display-name = "km: ⚔";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -452,7 +452,7 @@
         /* ( ͡° ͜ʖ ͡°) */
         km_lenny: km_lenny {
             compatible = "zmk,behavior-macro";
-            display-name = "lenny";
+            display-name = "km: ( ͡° ͜ʖ ͡°)";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -497,7 +497,7 @@
         /* ʕ•ᴥ•ʔ */
         km_bear: km_bear {
             compatible = "zmk,behavior-macro";
-            display-name = "bear";
+            display-name = "km: ʕ•ᴥ•ʔ";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -532,7 +532,7 @@
         /* ¯\_(ツ)_/¯ */
         km_shrug: km_shrug {
             compatible = "zmk,behavior-macro";
-            display-name = "shrug";
+            display-name = "km: ¯\\_(ツ)_/¯";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -563,7 +563,7 @@
         /* (¬‿¬) */
         km_smug: km_smug {
             compatible = "zmk,behavior-macro";
-            display-name = "smug";
+            display-name = "km: (¬‿¬)";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -590,7 +590,7 @@
         /* (*^‿^*) */
         km_blush: km_blush {
             compatible = "zmk,behavior-macro";
-            display-name = "blush";
+            display-name = "km: (*^‿^*)";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -611,7 +611,7 @@
         /* ┐(´д`)┌ */
         km_whatever: km_whatever {
             compatible = "zmk,behavior-macro";
-            display-name = "whatever";
+            display-name = "km: ┐(´д`)┌";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -644,7 +644,7 @@
         /* (╯°□°)╯︵ ┻━┻ */
         km_flip: km_flip {
             compatible = "zmk,behavior-macro";
-            display-name = "flip";
+            display-name = "km: (╯°□°)╯︵ ┻━┻";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -702,7 +702,7 @@
         /* ಠ_ಠ */
         km_disapprove: km_disapprove {
             compatible = "zmk,behavior-macro";
-            display-name = "disapprove";
+            display-name = "km: ಠ_ಠ";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -723,7 +723,7 @@
         /* (⊙_☉) */
         km_wtf: km_wtf {
             compatible = "zmk,behavior-macro";
-            display-name = "wtf";
+            display-name = "km: (⊙_☉)";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -746,7 +746,7 @@
         /* (￣ー￣) */
         km_meh: km_meh {
             compatible = "zmk,behavior-macro";
-            display-name = "meh";
+            display-name = "km: (￣ー￣)";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -773,7 +773,7 @@
         /* ☣ */
         km_geek_biohazard: km_geek_biohazard {
             compatible = "zmk,behavior-macro";
-            display-name = "geek_biohazard";
+            display-name = "km: ☣";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -788,7 +788,7 @@
         /* ☄ */
         km_geek_comet: km_geek_comet {
             compatible = "zmk,behavior-macro";
-            display-name = "geek_comet";
+            display-name = "km: ☄";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -803,7 +803,7 @@
         /* (ᵔᴥᵔ) */
         km_pet: km_pet {
             compatible = "zmk,behavior-macro";
-            display-name = "pet";
+            display-name = "km: (ᵔᴥᵔ)";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -830,7 +830,7 @@
         /* (☞ﾟヮﾟ)☞ */
         km_point_r: km_point_r {
             compatible = "zmk,behavior-macro";
-            display-name = "point_r";
+            display-name = "km: (☞ﾟヮﾟ)☞";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -867,7 +867,7 @@
         /* ☜(ﾟヮﾟ☜) */
         km_point_l: km_point_l {
             compatible = "zmk,behavior-macro";
-            display-name = "point_l";
+            display-name = "km: ☜(ﾟヮﾟ☜)";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -904,7 +904,7 @@
         /* ༼ つ ◕_◕ ༽つ */
         km_give: km_give {
             compatible = "zmk,behavior-macro";
-            display-name = "give";
+            display-name = "km: ༼ つ ◕_◕ ༽つ";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -948,7 +948,7 @@
         /* ᕦ(ò_óˇ)ᕤ */
         km_flex: km_flex {
             compatible = "zmk,behavior-macro";
-            display-name = "flex";
+            display-name = "km: ᕦ(ò_óˇ)ᕤ";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -986,7 +986,7 @@
         /* ¯\(°_o)/¯ */
         km_shrug2: km_shrug2 {
             compatible = "zmk,behavior-macro";
-            display-name = "shrug2";
+            display-name = "km: ¯\\(°_o)/¯";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -1017,7 +1017,7 @@
         /* (ง'̀-'́)ง */
         km_fight: km_fight {
             compatible = "zmk,behavior-macro";
-            display-name = "fight";
+            display-name = "km: (ง'̀-'́)ง";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -1052,7 +1052,7 @@
         /* (⌐■_■) */
         km_cool: km_cool {
             compatible = "zmk,behavior-macro";
-            display-name = "cool";
+            display-name = "km: (⌐■_■)";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -1080,7 +1080,7 @@
         /* ~(˘▾˘~) */
         km_dance: km_dance {
             compatible = "zmk,behavior-macro";
-            display-name = "dance";
+            display-name = "km: ~(˘▾˘~)";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -1109,7 +1109,7 @@
         /* ʘ‿ʘ */
         km_stare: km_stare {
             compatible = "zmk,behavior-macro";
-            display-name = "stare";
+            display-name = "km: ʘ‿ʘ";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -1134,7 +1134,7 @@
         /* ⚗ */
         km_geek_alembic: km_geek_alembic {
             compatible = "zmk,behavior-macro";
-            display-name = "geek_alembic";
+            display-name = "km: ⚗";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -1149,7 +1149,7 @@
         /* ⌬ */
         km_geek_benzene: km_geek_benzene {
             compatible = "zmk,behavior-macro";
-            display-name = "geek_benzene";
+            display-name = "km: ⌬";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -1164,7 +1164,7 @@
         /* ⏵ */
         km_geek_play: km_geek_play {
             compatible = "zmk,behavior-macro";
-            display-name = "geek_play";
+            display-name = "km: ⏵";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -1179,7 +1179,7 @@
         /* 🖧 */
         km_geek_lan: km_geek_lan {
             compatible = "zmk,behavior-macro";
-            display-name = "geek_lan";
+            display-name = "km: 🖧";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -1194,7 +1194,7 @@
         /* 🖳 */
         km_geek_retro_pc: km_geek_retro_pc {
             compatible = "zmk,behavior-macro";
-            display-name = "geek_retro_pc";
+            display-name = "km: 🖳";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;

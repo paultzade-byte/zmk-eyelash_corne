@@ -117,6 +117,11 @@ def macro_steps(text: str) -> list[str]:
     return steps
 
 
+def dts_str(text: str) -> str:
+    """Рядок для devicetree: екрануємо \\ і \"."""
+    return text.replace("\\", "\\\\").replace('"', '\\"')
+
+
 def main() -> None:
     entries = [e for e in TOP + HOME + BOTTOM + THUMBS if e]
     names = [n for n, _ in entries]
@@ -133,7 +138,7 @@ def main() -> None:
             f"        /* {text} */",
             f"        km_{name}: km_{name} {{",
             '            compatible = "zmk,behavior-macro";',
-            f'            display-name = "{name}";',
+            f'            display-name = "km: {dts_str(text)}";',
             "            #binding-cells = <0>;",
             "            wait-ms = <8>;",
             "            tap-ms = <8>;",
