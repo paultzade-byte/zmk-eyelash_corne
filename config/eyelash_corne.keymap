@@ -165,9 +165,9 @@
         layer_cyr {
             display-name = "CYR";
             bindings = <
-                /* верх */ &lt L_FN ESC  &nr SEMI  &nr COMMA  &nr E  &nr L  &nr I  &trans  &nr O  &nr U  &nr K  &nr LBKT  &nr DOT  &lt L_FN RET
-                /* дім */ &lt L_CYR_S P  &nr C  &nr Y  &hml LSHFT J  &nr N  &nr R  &trans  &trans  &trans  &nr B  &nr S  &hmr RSHFT H  &nr F  &nr D  &nr RBKT
-                /* низ */ &lt L_SYMBOL A  &lt_cd L_DIGITS 0  &nr G  &hml LC(C) M  &hml LC(V) X  &nr W  &trans  &trans  &nr SQT  &nr Z  &nr V  &nr T  &nr Q  &lt L_SYMBOL LS(GRAVE)
+                /* верх */ &lt L_FN ESC  &nr I  &nr COMMA  &nr E  &nr L  &nr RBKT  &trans  &nr DOT  &nr U  &nr K  &nr Z  &nr LBKT  &lt L_FN RET
+                /* дім */ &lt L_CYR_S SEMI  &nr C  &nr Y  &hml LSHFT J  &nr R  &nr N  &trans  &trans  &trans  &nr B  &nr S  &hmr RSHFT H  &nr F  &nr D  &nr O
+                /* низ */ &lt L_SYMBOL A  &lt_cd L_DIGITS 0  &nr G  &hml LC(C) M  &hml LC(V) X  &nr W  &trans  &trans  &nr SQT  &nr P  &nr V  &nr T  &nr Q  &lt L_SYMBOL LS(GRAVE)
                 /* тхамби */ &mt LCTRL LA(LS(LEFT))  &mt LALT BSPC  &mt LGUI TAB  &sl L_CYR_S  &lt L_DIGITS SPACE  &mt LA(RSHFT) LA(LS(RIGHT))
             >;
         };
@@ -187,7 +187,7 @@
             bindings = <
                 /* верх */ &kp LA(HOME)  &kp HOME  &kp LA(LEFT)  &kp LA(RIGHT)  &kp END  &kp PG_UP  &trans  &kp KP_SLASH  &kp N7  &kp N8  &kp N9  &kp LS(N8)  &trans
                 /* дім */ &kp LA(END)  &kp LEFT  &kp UP  &hml LSHFT DOWN  &kp RIGHT  &kp PG_DN  &trans  &trans  &trans  &kp MINUS  &kp N4  &hmr RSHFT N5  &kp N6  &kp LS(EQUAL)  &kp LSHFT
-                /* низ */ &kp LGUI  &kp K_APP  &kp LC(TAB)  &kp TAB  &kp LS(N7)  &none  &trans  &trans  &kp N0  &kp N1  &kp N2  &kp N3  &kp EQUAL  &kp KP_DOT
+                /* низ */ &kp LGUI  &kp K_APP  &kp LC(TAB)  &kp TAB  &kp LS(N7)  &kp RET  &trans  &trans  &kp N0  &kp N1  &kp N2  &kp N3  &kp EQUAL  &kp KP_DOT
                 /* тхамби */ &mt LCTRL LS(LC(LEFT))  &mt LALT BSPC  &mt LGUI DEL  &kp LS(DEL)  &kp SPACE  &none
             >;
         };
