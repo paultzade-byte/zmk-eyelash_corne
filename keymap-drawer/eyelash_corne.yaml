@@ -51,24 +51,24 @@ layers:
   - {t: 'Alt+Sft+$$mdi:arrow-right-bold$$', h: 'Alt+$$mdi:apple-keyboard-shift$$'}
   CYR:
   - {t: '$$mdi:keyboard-esc$$', h: FN}
-  - '&nr SEMI'
+  - '&nr I'
   - '&nr COMMA'
   - '&nr E'
   - '&nr L'
-  - '&nr I'
+  - '&nr RBKT'
   - {t: '$$mdi:transfer$$', type: trans}
-  - '&nr O'
+  - '&nr DOT'
   - '&nr U'
   - '&nr K'
+  - '&nr Z'
   - '&nr LBKT'
-  - '&nr DOT'
   - {t: '$$mdi:keyboard-return$$', h: FN}
-  - {t: P, h: CYR_S}
+  - {t: ;, h: CYR_S, s: ':'}
   - '&nr C'
   - '&nr Y'
   - {t: J, h: '$$mdi:apple-keyboard-shift$$'}
-  - '&nr N'
   - '&nr R'
+  - '&nr N'
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
@@ -77,7 +77,7 @@ layers:
   - {t: H, h: '$$mdi:apple-keyboard-shift$$'}
   - '&nr F'
   - '&nr D'
-  - '&nr RBKT'
+  - '&nr O'
   - {t: A, h: SYMBOL}
   - {t: Sft+/, h: DIGITS, s: /}
   - '&nr G'
@@ -87,7 +87,7 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - '&nr SQT'
-  - '&nr Z'
+  - '&nr P'
   - '&nr V'
   - '&nr T'
   - '&nr Q'
@@ -181,7 +181,7 @@ layers:
   - Ctl+$$mdi:keyboard-tab$$
   - $$mdi:keyboard-tab$$
   - {t: Sft+7, s: Sft+&}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:keyboard-return$$', type: enter}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '0', s: )}

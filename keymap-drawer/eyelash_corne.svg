@@ -596,7 +596,7 @@ rect.held, rect.combo.held {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key"/>
 <text x="0" y="-4" class="key tap">
-<tspan x="0" dy="-0.6em">&amp;nr</tspan><tspan x="0" dy="1.2em">SEMI</tspan>
+<tspan x="0" dy="-0.6em">&amp;nr</tspan><tspan x="0" dy="1.2em">I</tspan>
 </text>
 </g>
 <g transform="translate(140, 35)" class="key keypos-2">
@@ -624,7 +624,7 @@ rect.held, rect.combo.held {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key"/>
 <text x="0" y="-4" class="key tap">
-<tspan x="0" dy="-0.6em">&amp;nr</tspan><tspan x="0" dy="1.2em">I</tspan>
+<tspan x="0" dy="-0.6em">&amp;nr</tspan><tspan x="0" dy="1.2em">RBKT</tspan>
 </text>
 </g>
 <g transform="translate(546, 41)" class="key trans keypos-6">
@@ -636,7 +636,7 @@ rect.held, rect.combo.held {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key"/>
 <text x="0" y="-4" class="key tap">
-<tspan x="0" dy="-0.6em">&amp;nr</tspan><tspan x="0" dy="1.2em">O</tspan>
+<tspan x="0" dy="-0.6em">&amp;nr</tspan><tspan x="0" dy="1.2em">DOT</tspan>
 </text>
 </g>
 <g transform="translate(728, 35)" class="key keypos-8">
@@ -657,14 +657,14 @@ rect.held, rect.combo.held {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key"/>
 <text x="0" y="-4" class="key tap">
-<tspan x="0" dy="-0.6em">&amp;nr</tspan><tspan x="0" dy="1.2em">LBKT</tspan>
+<tspan x="0" dy="-0.6em">&amp;nr</tspan><tspan x="0" dy="1.2em">Z</tspan>
 </text>
 </g>
 <g transform="translate(896, 49)" class="key keypos-11">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key"/>
 <text x="0" y="-4" class="key tap">
-<tspan x="0" dy="-0.6em">&amp;nr</tspan><tspan x="0" dy="1.2em">DOT</tspan>
+<tspan x="0" dy="-0.6em">&amp;nr</tspan><tspan x="0" dy="1.2em">LBKT</tspan>
 </text>
 </g>
 <g transform="translate(952, 49)" class="key keypos-12">
@@ -677,10 +677,11 @@ rect.held, rect.combo.held {
 <g transform="translate(28, 105)" class="key keypos-13">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key"/>
-<text x="0" y="-4" class="key tap">P</text>
+<text x="0" y="-4" class="key tap">;</text>
 <a href="#CYR_S">
 <text x="0" y="24" class="key hold layer-activator">CYR_S</text>
-</a></g>
+</a><text x="0" y="-24" class="key shifted">:</text>
+</g>
 <g transform="translate(84, 105)" class="key keypos-14">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key"/>
@@ -705,14 +706,14 @@ rect.held, rect.combo.held {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key"/>
 <text x="0" y="-4" class="key tap">
-<tspan x="0" dy="-0.6em">&amp;nr</tspan><tspan x="0" dy="1.2em">N</tspan>
+<tspan x="0" dy="-0.6em">&amp;nr</tspan><tspan x="0" dy="1.2em">R</tspan>
 </text>
 </g>
 <g transform="translate(308, 97)" class="key keypos-18">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key"/>
 <text x="0" y="-4" class="key tap">
-<tspan x="0" dy="-0.6em">&amp;nr</tspan><tspan x="0" dy="1.2em">R</tspan>
+<tspan x="0" dy="-0.6em">&amp;nr</tspan><tspan x="0" dy="1.2em">N</tspan>
 </text>
 </g>
 <g transform="translate(490, 97)" class="key trans keypos-19">
@@ -768,7 +769,7 @@ rect.held, rect.combo.held {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key"/>
 <text x="0" y="-4" class="key tap">
-<tspan x="0" dy="-0.6em">&amp;nr</tspan><tspan x="0" dy="1.2em">RBKT</tspan>
+<tspan x="0" dy="-0.6em">&amp;nr</tspan><tspan x="0" dy="1.2em">O</tspan>
 </text>
 </g>
 <g transform="translate(28, 161)" class="key keypos-28">
@@ -833,7 +834,7 @@ rect.held, rect.combo.held {
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key side"/>
 <rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key"/>
 <text x="0" y="-4" class="key tap">
-<tspan x="0" dy="-0.6em">&amp;nr</tspan><tspan x="0" dy="1.2em">Z</tspan>
+<tspan x="0" dy="-0.6em">&amp;nr</tspan><tspan x="0" dy="1.2em">P</tspan>
 </text>
 </g>
 <g transform="translate(784, 140)" class="key keypos-38">
@@ -1396,10 +1397,10 @@ rect.held, rect.combo.held {
 <text x="0" y="-4" class="key tap">Sft+7</text>
 <text x="0" y="-24" class="key shifted">Sft+&amp;</text>
 </g>
-<g transform="translate(308, 153)" class="key none keypos-33">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key none side"/>
-<rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key none"/>
-<use href="#mdi:minus-circle-outline" xlink:href="#mdi:minus-circle-outline" x="-9" y="-13" height="18" width="18.0" class="key none tap glyph mdi:minus-circle-outline"/>
+<g transform="translate(308, 153)" class="key enter keypos-33">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key enter side"/>
+<rect rx="4" ry="4" x="-20" y="-24" width="40" height="40" class="key enter"/>
+<use href="#mdi:keyboard-return" xlink:href="#mdi:keyboard-return" x="-9" y="-13" height="18" width="18.0" class="key enter tap glyph mdi:keyboard-return"/>
 </g>
 <g transform="translate(378, 153)" class="key trans keypos-34">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans side"/>
