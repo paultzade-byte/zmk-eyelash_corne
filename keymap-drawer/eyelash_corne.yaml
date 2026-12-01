@@ -407,8 +407,8 @@ layers:
   - (｡•́︿•̀｡)
   - ☢
   - ⚔
-  - ( ͡° ͜ʖ ͡°)
-  - ʕ•ᴥ•ʔ
+  - {t: ( ͡° ͜ʖ ͡°), type: held}
+  - {t: ʕ•ᴥ•ʔ, type: held}
   - ¯\_(ツ)_/¯
   - (¬‿¬)
   - (*^‿^*)
@@ -436,12 +436,12 @@ layers:
   - ʘ‿ʘ
   - ⚗
   - ⌬
-  - {t: ⏵, type: held}
-  - {t: 🖧, type: held}
+  - ⏵
+  - 🖧
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - 🖳
   - {t: '$$mdi:minus-circle-outline$$', type: none}
 combos:
-- p: [43, 44]
+- p: [14, 15]
   k: {t: KAOMOJI, h: '$$mdi:gesture-tap-hold$$'}
   l: [GRAPH]
