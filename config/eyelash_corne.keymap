@@ -8,6 +8,7 @@
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/bt.h>
+#include <dt-bindings/zmk/outputs.h>
 
 #define L_GRAPH      0
 #define L_GRAPH_ALT  2
@@ -18,6 +19,7 @@
 #define L_CYR        1
 #define L_FN_C       7
 #define L_EMOJI      8
+#define L_BT         9
 
 /* Макроси текстових смайликів (scripts/gen_kaomoji.py) */
 #include "kaomoji.dtsi"
@@ -133,6 +135,29 @@
             bindings = <&to L_GRAPH>, <&kp LA(SPACE)>;
         };
 
+        /* Шар BT: дія + вихід із шару (&tog L_BT), тож клавіатура
+         * повертається на той шар, з якого прийшли (GRAPH чи CYR). 2026-12-05. */
+        bt_go: bt_select_exit {
+            compatible = "zmk,behavior-macro-one-param";
+            display-name = "BT Select";
+            #binding-cells = <1>;
+            bindings = <&macro_param_1to2 &bt BT_SEL MACRO_PLACEHOLDER>, <&tog L_BT>;
+        };
+
+        bt_clr_x: bt_clear_exit {
+            compatible = "zmk,behavior-macro";
+            display-name = "BT Clear";
+            #binding-cells = <0>;
+            bindings = <&bt BT_CLR>, <&tog L_BT>;
+        };
+
+        out_tog_x: out_toggle_exit {
+            compatible = "zmk,behavior-macro";
+            display-name = "USB/BT";
+            #binding-cells = <0>;
+            bindings = <&out OUT_TOG>, <&tog L_BT>;
+        };
+
     };
 
     /* Шар KAOMOJI: одночасно безіменний+мізинець лівої руки на домашньому
@@ -147,6 +172,15 @@
             key-positions = <14 15>;
             layers = <L_GRAPH>;
             bindings = <&sl L_EMOJI>;
+        };
+
+        /* Шар BT: тап обох верхніх кутів (Esc + Enter, позиції 0+12) разом
+         * вмикає/вимикає шар; працює на будь-якому шарі. 2026-12-05. */
+        combo_bt {
+            timeout-ms = <50>;
+            require-prior-idle-ms = <150>;
+            key-positions = <0 12>;
+            bindings = <&tog L_BT>;
         };
     };
 
@@ -237,6 +271,18 @@
             display-name = "KAOMOJI";
             bindings = <
 #include "kaomoji_layer.dtsi"
+            >;
+        };
+
+        /* Службовий шар Bluetooth (комбо Esc+Enter). Профілі: 0 ПК, 1 Мак,
+         * 2 телефон, 3 запас. Кожна дія сама виходить із шару. */
+        layer_bt {
+            display-name = "BT";
+            bindings = <
+                /* верх */ &tog L_BT  &none  &none  &none  &none  &none  &none  &none  &out_tog_x  &none  &none  &none  &tog L_BT
+                /* дім */ &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &bt_go 0  &bt_go 1  &bt_go 2  &bt_go 3  &none
+                /* низ */ &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &bt_clr_x
+                /* тхамби */ &none  &none  &none  &none  &none  &none
             >;
         };
     };
