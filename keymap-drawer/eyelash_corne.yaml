@@ -392,54 +392,54 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
-  KAOMOJI:
-  - ⚙
-  - (づ｡◕‿‿◕｡)づ
-  - ٩(◕‿◕)۶
-  - (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
-  - (◕‿◕✿)
-  - ♥‿♥
+  EMOJI:
+  - 👍
+  - 🤗
+  - 😂
+  - ✨
+  - 😊
+  - ❤️
   - {t: '$$mdi:transfer$$', type: trans}
-  - ಥ_ಥ
-  - (ノಠ益ಠ)ノ彡┻━┻
-  - ┬─┬ノ( º _ ºノ)
-  - (╥﹏╥)
-  - (｡•́︿•̀｡)
-  - ☢
-  - ⚔
-  - {t: ( ͡° ͜ʖ ͡°), type: held}
-  - {t: ʕ•ᴥ•ʔ, type: held}
-  - ¯\_(ツ)_/¯
-  - (¬‿¬)
-  - (*^‿^*)
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '$$mdi:transfer$$', type: trans}
-  - ┐(´д`)┌
-  - (╯°□°)╯︵ ┻━┻
-  - ಠ_ಠ
-  - (⊙_☉)
-  - (￣ー￣)
-  - ☣
-  - ☄
-  - (ᵔᴥᵔ)
-  - (☞ﾟヮﾟ)☞
-  - ☜(ﾟヮﾟ☜)
-  - ༼ つ ◕_◕ ༽つ
-  - ᕦ(ò_óˇ)ᕤ
+  - 🥲
+  - 😡
+  - 🙏
+  - 😭
+  - 😢
+  - 🔥
+  - ✅
+  - {t: 😏, type: held}
+  - {t: 😍, type: held}
+  - 🤷
+  - 😉
+  - 😁
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
-  - ¯\(°_o)/¯
-  - (ง'̀-'́)ง
-  - (⌐■_■)
-  - ~(˘▾˘~)
-  - ʘ‿ʘ
-  - ⚗
-  - ⌬
-  - ⏵
-  - 🖧
+  - {t: '$$mdi:transfer$$', type: trans}
+  - 🙄
+  - 🤦
+  - 😐
+  - 😱
+  - 🤔
+  - ❌
+  - 🎉
+  - 😘
+  - 👌
+  - 👏
+  - 🤝
+  - 💪
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - 😅
+  - 🤣
+  - 😎
+  - 🥳
+  - 👀
+  - 💯
+  - 🇺🇦
+  - ☕
+  - 😴
   - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - 🖳
+  - 🙈
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   BT:
   - {t: BT, h: toggle}
@@ -492,7 +492,7 @@ layers:
   - {t: '$$mdi:minus-circle-outline$$', type: none}
 combos:
 - p: [14, 15]
-  k: {t: KAOMOJI, h: '$$mdi:gesture-tap-hold$$'}
+  k: {t: EMOJI, h: '$$mdi:gesture-tap-hold$$'}
   l: [GRAPH]
 - p: [0, 12]
   k: {t: BT, h: toggle}
