@@ -71,6 +71,23 @@ THUMBS = [
     None,
 ]
 
+# Шар EMOJI_TXT (комбо R+T): ті самі позиції, але друкує текстовий код
+# ":fire:" — його самі перетворюють Telegram/Slack/Discord/GitHub на будь-якій ОС.
+SHORTCODES = {
+    "thumbsup": ":+1:", "hug": ":hugs:", "joy": ":joy:", "sparkles": ":sparkles:",
+    "smile": ":blush:", "heart": ":heart:", "smile_tear": ":smiling_face_with_tear:",
+    "rage": ":rage:", "pray": ":pray:", "sob": ":sob:", "cry": ":cry:", "fire": ":fire:",
+    "check": ":white_check_mark:", "smirk": ":smirk:", "heart_eyes": ":heart_eyes:",
+    "shrug": ":shrug:", "wink": ":wink:", "grin": ":grin:", "eyeroll": ":roll_eyes:",
+    "facepalm": ":facepalm:", "neutral": ":neutral_face:", "scream": ":scream:",
+    "thinking": ":thinking:", "cross": ":x:", "tada": ":tada:", "kiss": ":kissing_heart:",
+    "ok": ":ok_hand:", "clap": ":clap:", "handshake": ":handshake:", "muscle": ":muscle:",
+    "sweat_smile": ":sweat_smile:", "rofl": ":rofl:", "cool": ":sunglasses:",
+    "party": ":partying_face:", "eyes": ":eyes:", "hundred": ":100:",
+    "flag_ua": ":flag_ua:", "coffee": ":coffee:", "sleep": ":sleeping:",
+    "see_no_evil": ":see_no_evil:",
+}
+
 # US ASCII -> (keycode, shift)
 _PLAIN = {
     " ": "SPACE", "-": "MINUS", "=": "EQUAL", "[": "LBKT", "]": "RBKT",
@@ -117,24 +134,17 @@ def macro_steps(text: str) -> list[str]:
     return steps
 
 
-def main() -> None:
-    entries = [e for e in TOP + HOME + BOTTOM + THUMBS if e]
-    names = [n for n, _ in entries]
-    assert len(names) == len(set(names)), "дублікати імен"
-
-    out = [
-        "/* Згенеровано scripts/gen_kaomoji.py — не редагувати вручну. */",
-        "/ {",
-        "    macros {",
-    ]
+def _macros(entries, prefix, header):
+    out = [f"/* Згенеровано scripts/gen_kaomoji.py — {header}; не редагувати вручну. */",
+           "/ {", "    macros {"]
     for name, text in entries:
         steps = macro_steps(text)
         out += [
             f"        /* {text} */",
-            f"        km_{name}: km_{name} {{",
+            f"        {prefix}_{name}: {prefix}_{name} {{",
             '            compatible = "zmk,behavior-macro";',
             # лише ASCII: Zephyr кладе рядок у C-макрос без лапок (Unicode ламає збірку)
-            f'            display-name = "km: {name}";',
+            f'            display-name = "{prefix}: {name}";',
             "            #binding-cells = <0>;",
             "            wait-ms = <8>;",
             "            tap-ms = <8>;",
@@ -143,23 +153,38 @@ def main() -> None:
             "                ;",
             "        };",
         ]
-    out += ["    };", "};", ""]
-    (ROOT / "config/kaomoji.dtsi").write_text("\n".join(out), encoding="utf-8")
+    return "\n".join(out + ["    };", "};", ""])
 
+
+def _layer(prefix, title):
     def b(e):
-        return f"&km_{e[0]}" if e else "&none"
+        return f"&{prefix}_{e[0]}" if e else "&none"
 
-    left = lambda row: "  ".join(b(e) for e in row[:6])
-    right = lambda row: "  ".join(b(e) for e in row[6:])
-    layer = [
-        "/* Згенеровано scripts/gen_kaomoji.py — bindings шару KAOMOJI. */",
+    left = lambda row: "  ".join(b(e) for e in row[:6])  # noqa: E731
+    right = lambda row: "  ".join(b(e) for e in row[6:])  # noqa: E731
+    return "\n".join([
+        f"/* Згенеровано scripts/gen_kaomoji.py — bindings шару {title}. */",
         f"/* верх */ {left(TOP)}  &trans  {right(TOP)}",
         f"/* дім */ {left(HOME)}  &trans  &trans  &trans  {right(HOME)}",
         f"/* низ */ {left(BOTTOM)}  &trans  &trans  {right(BOTTOM)}",
         "/* тхамби */ " + "  ".join(b(e) for e in THUMBS),
         "",
-    ]
-    (ROOT / "config/kaomoji_layer.dtsi").write_text("\n".join(layer), encoding="utf-8")
+    ])
+
+
+def main() -> None:
+    entries = [e for e in TOP + HOME + BOTTOM + THUMBS if e]
+    names = [n for n, _ in entries]
+    assert len(names) == len(set(names)), "дублікати імен"
+    assert set(names) == set(SHORTCODES), "SHORTCODES не збігається з шаром"
+    assert all(t.isascii() for t in SHORTCODES.values())
+    codes = [(n, SHORTCODES[n]) for n in names]
+
+    cfg_dir = ROOT / "config"
+    (cfg_dir / "kaomoji.dtsi").write_text(_macros(entries, "km", "емодзі (Ctrl+Shift+U)"), encoding="utf-8")
+    (cfg_dir / "kaomoji_layer.dtsi").write_text(_layer("km", "EMOJI"), encoding="utf-8")
+    (cfg_dir / "emoji_text.dtsi").write_text(_macros(codes, "sc", "текстові коди :name:"), encoding="utf-8")
+    (cfg_dir / "emoji_text_layer.dtsi").write_text(_layer("sc", "EMOJI_TXT"), encoding="utf-8")
 
     # Підписи для keymap-drawer
     cfg = ROOT / "keymap_drawer.config.yaml"
@@ -169,6 +194,8 @@ def main() -> None:
     for name, kao in entries:
         esc = kao.replace("\\", "\\\\").replace('"', '\\"')
         block += f'    "&km_{name}": "{esc}"\n'
+    for name, code in codes:
+        block += f'    "&sc_{name}": "{code}"\n'
     block += end
     if begin in text:
         pre, rest = text.split(begin, 1)
@@ -179,8 +206,8 @@ def main() -> None:
         text = text.replace(anchor, anchor + block, 1)
     cfg.write_text(text, encoding="utf-8")
 
-    total = sum(len(macro_steps(t)) for _, t in entries)
-    print(f"{len(entries)} макросів, {total} кроків; записано kaomoji.dtsi, kaomoji_layer.dtsi")
+    total = sum(len(macro_steps(t)) for _, t in entries + codes)
+    print(f"{len(entries) + len(codes)} макросів, {total} кроків; записано kaomoji*.dtsi, emoji_text*.dtsi")
 
 
 if __name__ == "__main__":

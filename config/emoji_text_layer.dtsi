@@ -1,0 +1,5 @@
+/* Згенеровано scripts/gen_kaomoji.py — bindings шару EMOJI_TXT. */
+/* верх */ &sc_thumbsup  &sc_hug  &sc_joy  &sc_sparkles  &sc_smile  &sc_heart  &trans  &sc_smile_tear  &sc_rage  &sc_pray  &sc_sob  &sc_cry  &sc_fire
+/* дім */ &sc_check  &sc_smirk  &sc_heart_eyes  &sc_shrug  &sc_wink  &sc_grin  &trans  &trans  &trans  &sc_eyeroll  &sc_facepalm  &sc_neutral  &sc_scream  &sc_thinking  &sc_cross
+/* низ */ &sc_tada  &sc_kiss  &sc_ok  &sc_clap  &sc_handshake  &sc_muscle  &trans  &trans  &sc_sweat_smile  &sc_rofl  &sc_cool  &sc_party  &sc_eyes  &sc_hundred
+/* тхамби */ &sc_flag_ua  &sc_coffee  &sc_sleep  &none  &sc_see_no_evil  &none

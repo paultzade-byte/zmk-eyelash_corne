@@ -20,9 +20,12 @@
 #define L_FN_C       7
 #define L_EMOJI      8
 #define L_BT         9
+#define L_EMOJI_TXT 10
 
 /* Макроси текстових смайликів (scripts/gen_kaomoji.py) */
 #include "kaomoji.dtsi"
+/* Ті самі емодзі текстовими кодами :fire: (комбо R+T) */
+#include "emoji_text.dtsi"
 
 / {
     behaviors {
@@ -174,6 +177,17 @@
             bindings = <&sl L_EMOJI>;
         };
 
+        /* Шар EMOJI_TXT: безіменний+середній лівої на домашньому ряду (R+T,
+         * 15+16) -> one-shot шар, наступна клавіша друкує код ":fire:" (ASCII,
+         * працює на будь-якій ОС, перетворює месенджер). Лише на GRAPH. 2026-12-09. */
+        combo_emoji_text {
+            timeout-ms = <40>;
+            require-prior-idle-ms = <150>;
+            key-positions = <15 16>;
+            layers = <L_GRAPH>;
+            bindings = <&sl L_EMOJI_TXT>;
+        };
+
         /* Шар BT: тап обох верхніх кутів (Esc + Enter, позиції 0+12) разом
          * вмикає/вимикає шар; працює на будь-якому шарі. 2026-12-05. */
         combo_bt {
@@ -283,6 +297,15 @@
                 /* дім */ &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &bt_go 0  &bt_go 1  &bt_go 2  &bt_go 3  &none
                 /* низ */ &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &bt_clr_x
                 /* тхамби */ &none  &none  &none  &none  &none  &none
+            >;
+        };
+
+        /* Ті самі емодзі текстовими кодами (scripts/gen_kaomoji.py). Останнім,
+         * щоб не зсувати id шарів, збережених у Studio. */
+        layer_emoji_text {
+            display-name = "EMOJI_TXT";
+            bindings = <
+#include "emoji_text_layer.dtsi"
             >;
         };
     };

@@ -1,0 +1,760 @@
+/* Згенеровано scripts/gen_kaomoji.py — текстові коди :name:; не редагувати вручну. */
+/ {
+    macros {
+        /* :+1: */
+        sc_thumbsup: sc_thumbsup {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: thumbsup";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp LS(EQUAL)>
+                , <&macro_tap &kp N1>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :hugs: */
+        sc_hug: sc_hug {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: hug";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp H>
+                , <&macro_tap &kp U>
+                , <&macro_tap &kp G>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :joy: */
+        sc_joy: sc_joy {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: joy";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp J>
+                , <&macro_tap &kp O>
+                , <&macro_tap &kp Y>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :sparkles: */
+        sc_sparkles: sc_sparkles {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: sparkles";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp P>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp R>
+                , <&macro_tap &kp K>
+                , <&macro_tap &kp L>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :blush: */
+        sc_smile: sc_smile {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: smile";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp B>
+                , <&macro_tap &kp L>
+                , <&macro_tap &kp U>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp H>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :heart: */
+        sc_heart: sc_heart {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: heart";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp H>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp R>
+                , <&macro_tap &kp T>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :smiling_face_with_tear: */
+        sc_smile_tear: sc_smile_tear {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: smile_tear";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp M>
+                , <&macro_tap &kp I>
+                , <&macro_tap &kp L>
+                , <&macro_tap &kp I>
+                , <&macro_tap &kp N>
+                , <&macro_tap &kp G>
+                , <&macro_tap &kp LS(MINUS)>
+                , <&macro_tap &kp F>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp C>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp LS(MINUS)>
+                , <&macro_tap &kp W>
+                , <&macro_tap &kp I>
+                , <&macro_tap &kp T>
+                , <&macro_tap &kp H>
+                , <&macro_tap &kp LS(MINUS)>
+                , <&macro_tap &kp T>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp R>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :rage: */
+        sc_rage: sc_rage {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: rage";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp R>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp G>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :pray: */
+        sc_pray: sc_pray {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: pray";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp P>
+                , <&macro_tap &kp R>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp Y>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :sob: */
+        sc_sob: sc_sob {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: sob";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp O>
+                , <&macro_tap &kp B>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :cry: */
+        sc_cry: sc_cry {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: cry";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp C>
+                , <&macro_tap &kp R>
+                , <&macro_tap &kp Y>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :fire: */
+        sc_fire: sc_fire {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: fire";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp F>
+                , <&macro_tap &kp I>
+                , <&macro_tap &kp R>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :white_check_mark: */
+        sc_check: sc_check {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: check";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp W>
+                , <&macro_tap &kp H>
+                , <&macro_tap &kp I>
+                , <&macro_tap &kp T>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp LS(MINUS)>
+                , <&macro_tap &kp C>
+                , <&macro_tap &kp H>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp C>
+                , <&macro_tap &kp K>
+                , <&macro_tap &kp LS(MINUS)>
+                , <&macro_tap &kp M>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp R>
+                , <&macro_tap &kp K>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :smirk: */
+        sc_smirk: sc_smirk {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: smirk";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp M>
+                , <&macro_tap &kp I>
+                , <&macro_tap &kp R>
+                , <&macro_tap &kp K>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :heart_eyes: */
+        sc_heart_eyes: sc_heart_eyes {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: heart_eyes";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp H>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp R>
+                , <&macro_tap &kp T>
+                , <&macro_tap &kp LS(MINUS)>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp Y>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :shrug: */
+        sc_shrug: sc_shrug {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: shrug";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp H>
+                , <&macro_tap &kp R>
+                , <&macro_tap &kp U>
+                , <&macro_tap &kp G>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :wink: */
+        sc_wink: sc_wink {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: wink";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp W>
+                , <&macro_tap &kp I>
+                , <&macro_tap &kp N>
+                , <&macro_tap &kp K>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :grin: */
+        sc_grin: sc_grin {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: grin";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp G>
+                , <&macro_tap &kp R>
+                , <&macro_tap &kp I>
+                , <&macro_tap &kp N>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :roll_eyes: */
+        sc_eyeroll: sc_eyeroll {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: eyeroll";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp R>
+                , <&macro_tap &kp O>
+                , <&macro_tap &kp L>
+                , <&macro_tap &kp L>
+                , <&macro_tap &kp LS(MINUS)>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp Y>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :facepalm: */
+        sc_facepalm: sc_facepalm {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: facepalm";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp F>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp C>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp P>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp L>
+                , <&macro_tap &kp M>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :neutral_face: */
+        sc_neutral: sc_neutral {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: neutral";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp N>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp U>
+                , <&macro_tap &kp T>
+                , <&macro_tap &kp R>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp L>
+                , <&macro_tap &kp LS(MINUS)>
+                , <&macro_tap &kp F>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp C>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :scream: */
+        sc_scream: sc_scream {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: scream";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp C>
+                , <&macro_tap &kp R>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp M>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :thinking: */
+        sc_thinking: sc_thinking {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: thinking";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp T>
+                , <&macro_tap &kp H>
+                , <&macro_tap &kp I>
+                , <&macro_tap &kp N>
+                , <&macro_tap &kp K>
+                , <&macro_tap &kp I>
+                , <&macro_tap &kp N>
+                , <&macro_tap &kp G>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :x: */
+        sc_cross: sc_cross {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: cross";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp X>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :tada: */
+        sc_tada: sc_tada {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: tada";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp T>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp D>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :kissing_heart: */
+        sc_kiss: sc_kiss {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: kiss";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp K>
+                , <&macro_tap &kp I>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp I>
+                , <&macro_tap &kp N>
+                , <&macro_tap &kp G>
+                , <&macro_tap &kp LS(MINUS)>
+                , <&macro_tap &kp H>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp R>
+                , <&macro_tap &kp T>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :ok_hand: */
+        sc_ok: sc_ok {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: ok";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp O>
+                , <&macro_tap &kp K>
+                , <&macro_tap &kp LS(MINUS)>
+                , <&macro_tap &kp H>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp N>
+                , <&macro_tap &kp D>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :clap: */
+        sc_clap: sc_clap {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: clap";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp C>
+                , <&macro_tap &kp L>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp P>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :handshake: */
+        sc_handshake: sc_handshake {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: handshake";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp H>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp N>
+                , <&macro_tap &kp D>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp H>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp K>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :muscle: */
+        sc_muscle: sc_muscle {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: muscle";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp M>
+                , <&macro_tap &kp U>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp C>
+                , <&macro_tap &kp L>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :sweat_smile: */
+        sc_sweat_smile: sc_sweat_smile {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: sweat_smile";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp W>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp T>
+                , <&macro_tap &kp LS(MINUS)>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp M>
+                , <&macro_tap &kp I>
+                , <&macro_tap &kp L>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :rofl: */
+        sc_rofl: sc_rofl {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: rofl";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp R>
+                , <&macro_tap &kp O>
+                , <&macro_tap &kp F>
+                , <&macro_tap &kp L>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :sunglasses: */
+        sc_cool: sc_cool {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: cool";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp U>
+                , <&macro_tap &kp N>
+                , <&macro_tap &kp G>
+                , <&macro_tap &kp L>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :partying_face: */
+        sc_party: sc_party {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: party";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp P>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp R>
+                , <&macro_tap &kp T>
+                , <&macro_tap &kp Y>
+                , <&macro_tap &kp I>
+                , <&macro_tap &kp N>
+                , <&macro_tap &kp G>
+                , <&macro_tap &kp LS(MINUS)>
+                , <&macro_tap &kp F>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp C>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :eyes: */
+        sc_eyes: sc_eyes {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: eyes";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp Y>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :100: */
+        sc_hundred: sc_hundred {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: hundred";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp N1>
+                , <&macro_tap &kp N0>
+                , <&macro_tap &kp N0>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :flag_ua: */
+        sc_flag_ua: sc_flag_ua {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: flag_ua";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp F>
+                , <&macro_tap &kp L>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp G>
+                , <&macro_tap &kp LS(MINUS)>
+                , <&macro_tap &kp U>
+                , <&macro_tap &kp A>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :coffee: */
+        sc_coffee: sc_coffee {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: coffee";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp C>
+                , <&macro_tap &kp O>
+                , <&macro_tap &kp F>
+                , <&macro_tap &kp F>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :sleeping: */
+        sc_sleep: sc_sleep {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: sleep";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp L>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp P>
+                , <&macro_tap &kp I>
+                , <&macro_tap &kp N>
+                , <&macro_tap &kp G>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+        /* :see_no_evil: */
+        sc_see_no_evil: sc_see_no_evil {
+            compatible = "zmk,behavior-macro";
+            display-name = "sc: see_no_evil";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_tap &kp LS(SEMI)>
+                , <&macro_tap &kp S>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp LS(MINUS)>
+                , <&macro_tap &kp N>
+                , <&macro_tap &kp O>
+                , <&macro_tap &kp LS(MINUS)>
+                , <&macro_tap &kp E>
+                , <&macro_tap &kp V>
+                , <&macro_tap &kp I>
+                , <&macro_tap &kp L>
+                , <&macro_tap &kp LS(SEMI)>
+                ;
+        };
+    };
+};
