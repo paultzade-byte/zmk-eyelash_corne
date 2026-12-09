@@ -1,5 +1,5 @@
 /* Згенеровано scripts/gen_kaomoji.py — bindings шару KAOMOJI. */
-/* верх */ &km_geek_gear  &km_hug  &km_joy  &km_sparkle  &km_flower  &km_love  &trans  &km_tears  &km_rage_flip  &km_unflip  &km_sob  &km_pout  &km_geek_radiation
-/* дім */ &km_geek_swords  &km_lenny  &km_bear  &km_shrug  &km_smug  &km_blush  &trans  &trans  &trans  &km_whatever  &km_flip  &km_disapprove  &km_wtf  &km_meh  &km_geek_biohazard
-/* низ */ &km_geek_comet  &km_pet  &km_point_r  &km_point_l  &km_give  &km_flex  &trans  &trans  &km_shrug2  &km_fight  &km_cool  &km_dance  &km_stare  &km_geek_alembic
-/* тхамби */ &km_geek_benzene  &km_geek_play  &km_geek_lan  &none  &km_geek_retro_pc  &none
+/* верх */ &km_thumbsup  &km_hug  &km_joy  &km_sparkles  &km_smile  &km_heart  &trans  &km_smile_tear  &km_rage  &km_pray  &km_sob  &km_cry  &km_fire
+/* дім */ &km_check  &km_smirk  &km_heart_eyes  &km_shrug  &km_wink  &km_grin  &trans  &trans  &trans  &km_eyeroll  &km_facepalm  &km_neutral  &km_scream  &km_thinking  &km_cross
+/* низ */ &km_tada  &km_kiss  &km_ok  &km_clap  &km_handshake  &km_muscle  &trans  &trans  &km_sweat_smile  &km_rofl  &km_cool  &km_party  &km_eyes  &km_hundred
+/* тхамби */ &km_flag_ua  &km_coffee  &km_sleep  &none  &km_see_no_evil  &none

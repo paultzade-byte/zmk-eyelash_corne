@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Генератор шару KAOMOJI: кожна клавіша друкує цілий текстовий смайлик.
+"""Генератор шару EMOJI (колишній KAOMOJI): кожна клавіша друкує емодзі.
 
 ZMK не вміє Unicode напряму, тож кожен символ макроса:
   * ASCII  -> звичайна клавіша (US-розкладка ОС, з Shift за потреби);
@@ -18,56 +18,56 @@ ROOT = Path(__file__).resolve().parent.parent
 # Розкладка шару (позиції як у keymap: 6 лівих колонок | 6 правих).
 # None = &none. Тхамби: 42 43 44 | 45 46 47 (45 лишаю порожнім).
 TOP = [
-    ("geek_gear", "⚙"),
-    ("hug", "(づ｡◕‿‿◕｡)づ"),
-    ("joy", "٩(◕‿◕)۶"),
-    ("sparkle", "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧"),
-    ("flower", "(◕‿◕✿)"),
-    ("love", "♥‿♥"),
+    ("thumbsup", "👍"),
+    ("hug", "🤗"),
+    ("joy", "😂"),
+    ("sparkles", "✨"),
+    ("smile", "😊"),
+    ("heart", "❤️"),
     # |
-    ("tears", "ಥ_ಥ"),
-    ("rage_flip", "(ノಠ益ಠ)ノ彡┻━┻"),
-    ("unflip", "┬─┬ノ( º _ ºノ)"),
-    ("sob", "(╥﹏╥)"),
-    ("pout", "(｡•́︿•̀｡)"),
-    ("geek_radiation", "☢"),
+    ("smile_tear", "🥲"),
+    ("rage", "😡"),
+    ("pray", "🙏"),
+    ("sob", "😭"),
+    ("cry", "😢"),
+    ("fire", "🔥"),
 ]
 HOME = [
-    ("geek_swords", "⚔"),
-    ("lenny", "( ͡° ͜ʖ ͡°)"),
-    ("bear", "ʕ•ᴥ•ʔ"),
-    ("shrug", "¯\\_(ツ)_/¯"),
-    ("smug", "(¬‿¬)"),
-    ("blush", "(*^‿^*)"),
+    ("check", "✅"),
+    ("smirk", "😏"),
+    ("heart_eyes", "😍"),
+    ("shrug", "🤷"),
+    ("wink", "😉"),
+    ("grin", "😁"),
     # |
-    ("whatever", "┐(´д`)┌"),
-    ("flip", "(╯°□°)╯︵ ┻━┻"),
-    ("disapprove", "ಠ_ಠ"),
-    ("wtf", "(⊙_☉)"),
-    ("meh", "(￣ー￣)"),
-    ("geek_biohazard", "☣"),
+    ("eyeroll", "🙄"),
+    ("facepalm", "🤦"),
+    ("neutral", "😐"),
+    ("scream", "😱"),
+    ("thinking", "🤔"),
+    ("cross", "❌"),
 ]
 BOTTOM = [
-    ("geek_comet", "☄"),
-    ("pet", "(ᵔᴥᵔ)"),
-    ("point_r", "(☞ﾟヮﾟ)☞"),
-    ("point_l", "☜(ﾟヮﾟ☜)"),
-    ("give", "༼ つ ◕_◕ ༽つ"),
-    ("flex", "ᕦ(ò_óˇ)ᕤ"),
+    ("tada", "🎉"),
+    ("kiss", "😘"),
+    ("ok", "👌"),
+    ("clap", "👏"),
+    ("handshake", "🤝"),
+    ("muscle", "💪"),
     # |
-    ("shrug2", "¯\\(°_o)/¯"),
-    ("fight", "(ง'̀-'́)ง"),
-    ("cool", "(⌐■_■)"),
-    ("dance", "~(˘▾˘~)"),
-    ("stare", "ʘ‿ʘ"),
-    ("geek_alembic", "⚗"),
+    ("sweat_smile", "😅"),
+    ("rofl", "🤣"),
+    ("cool", "😎"),
+    ("party", "🥳"),
+    ("eyes", "👀"),
+    ("hundred", "💯"),
 ]
 THUMBS = [
-    ("geek_benzene", "⌬"),
-    ("geek_play", "⏵"),
-    ("geek_lan", "🖧"),
+    ("flag_ua", "🇺🇦"),
+    ("coffee", "☕"),
+    ("sleep", "😴"),
     None,  # 45: тут на базі стоїть &sl GRAPH_ALT
-    ("geek_retro_pc", "🖳"),
+    ("see_no_evil", "🙈"),
     None,
 ]
 

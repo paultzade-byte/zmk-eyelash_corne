@@ -160,9 +160,9 @@
 
     };
 
-    /* Шар KAOMOJI: одночасно безіменний+мізинець лівої руки на домашньому
+    /* Шар EMOJI (був KAOMOJI, емодзі з 2026-12-09): одночасно безіменний+мізинець лівої руки на домашньому
      * ряду (N+R, позиції 14+15) -> one-shot шар,
-     * наступна клавіша друкує смайлик. Лише на GRAPH: макроси шлють ASCII
+     * наступна клавіша друкує емодзі. Лише на GRAPH: макроси шлють ASCII
      * під US-розкладку ОС і Ctrl+Shift+U для решти (IBus/GTK). 2026-11-28. */
     combos {
         compatible = "zmk,combos";
@@ -268,7 +268,7 @@
         };
 
         layer_emoji {
-            display-name = "KAOMOJI";
+            display-name = "EMOJI";
             bindings = <
 #include "kaomoji_layer.dtsi"
             >;
