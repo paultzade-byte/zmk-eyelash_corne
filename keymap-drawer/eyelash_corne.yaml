@@ -490,9 +490,61 @@ layers:
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
+  EMOJI_TXT:
+  - ':+1:'
+  - ':hugs:'
+  - ':joy:'
+  - ':sparkles:'
+  - ':blush:'
+  - ':heart:'
+  - {t: '$$mdi:transfer$$', type: trans}
+  - ':smiling_face_with_tear:'
+  - ':rage:'
+  - ':pray:'
+  - ':sob:'
+  - ':cry:'
+  - ':fire:'
+  - ':white_check_mark:'
+  - ':smirk:'
+  - {t: ':heart_eyes:', type: held}
+  - {t: ':shrug:', type: held}
+  - ':wink:'
+  - ':grin:'
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - ':roll_eyes:'
+  - ':facepalm:'
+  - ':neutral_face:'
+  - ':scream:'
+  - ':thinking:'
+  - ':x:'
+  - ':tada:'
+  - ':kissing_heart:'
+  - ':ok_hand:'
+  - ':clap:'
+  - ':handshake:'
+  - ':muscle:'
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - ':sweat_smile:'
+  - ':rofl:'
+  - ':sunglasses:'
+  - ':partying_face:'
+  - ':eyes:'
+  - ':100:'
+  - ':flag_ua:'
+  - ':coffee:'
+  - ':sleeping:'
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - ':see_no_evil:'
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
 combos:
 - p: [14, 15]
   k: {t: EMOJI, h: '$$mdi:gesture-tap-hold$$'}
+  l: [GRAPH]
+- p: [15, 16]
+  k: {t: EMOJI_TXT, h: '$$mdi:gesture-tap-hold$$'}
   l: [GRAPH]
 - p: [0, 12]
   k: {t: BT, h: toggle}
