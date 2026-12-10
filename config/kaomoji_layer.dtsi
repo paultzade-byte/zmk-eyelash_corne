@@ -1,5 +1,5 @@
 /* Згенеровано scripts/gen_kaomoji.py — bindings шару EMOJI. */
-/* верх */ &km_thumbsup  &km_hug  &km_joy  &km_sparkles  &km_smile  &km_heart  &trans  &km_smile_tear  &km_rage  &km_pray  &km_sob  &km_cry  &km_fire
-/* дім */ &km_check  &km_smirk  &km_heart_eyes  &km_shrug  &km_wink  &km_grin  &trans  &trans  &trans  &km_eyeroll  &km_facepalm  &km_neutral  &km_scream  &km_thinking  &km_cross
-/* низ */ &km_tada  &km_kiss  &km_ok  &km_clap  &km_handshake  &km_muscle  &trans  &trans  &km_sweat_smile  &km_rofl  &km_cool  &km_party  &km_eyes  &km_hundred
+/* верх */ &km_cross  &km_kiss  &km_heart_eyes  &km_joy  &km_smile  &km_grin  &trans  &km_wink  &km_rofl  &km_smirk  &km_cool  &km_hug  &km_check
+/* дім */ &km_tada  &km_party  &km_fire  &km_heart  &km_handshake  &km_sparkles  &trans  &trans  &trans  &km_pray  &km_ok  &km_thumbsup  &km_eyes  &km_muscle  &km_clap
+/* низ */ &km_neutral  &km_eyeroll  &km_shrug  &km_thinking  &km_facepalm  &km_sweat_smile  &trans  &trans  &km_smile_tear  &km_cry  &km_sob  &km_scream  &km_rage  &km_hundred
 /* тхамби */ &km_flag_ua  &km_coffee  &km_sleep  &none  &km_see_no_evil  &none

@@ -1,10 +1,10 @@
 /* Згенеровано scripts/gen_kaomoji.py — емодзі (Ctrl+Shift+U); не редагувати вручну. */
 / {
     macros {
-        /* 👍 */
-        km_thumbsup: km_thumbsup {
+        /* ❌ */
+        km_cross: km_cross {
             compatible = "zmk,behavior-macro";
-            display-name = "km: thumbsup";
+            display-name = "km: cross";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -12,14 +12,14 @@
                 = <&macro_press &kp LCTRL &kp LSHFT>
                 , <&macro_tap &kp U>
                 , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N4 &kp N4 &kp D>
+                , <&macro_tap &kp N2 &kp N7 &kp N4 &kp C>
                 , <&macro_tap &kp SPACE>
                 ;
         };
-        /* 🤗 */
-        km_hug: km_hug {
+        /* 😘 */
+        km_kiss: km_kiss {
             compatible = "zmk,behavior-macro";
-            display-name = "km: hug";
+            display-name = "km: kiss";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -27,7 +27,22 @@
                 = <&macro_press &kp LCTRL &kp LSHFT>
                 , <&macro_tap &kp U>
                 , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N9 &kp N1 &kp N7>
+                , <&macro_tap &kp N1 &kp F &kp N6 &kp N1 &kp N8>
+                , <&macro_tap &kp SPACE>
+                ;
+        };
+        /* 😍 */
+        km_heart_eyes: km_heart_eyes {
+            compatible = "zmk,behavior-macro";
+            display-name = "km: heart_eyes";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_press &kp LCTRL &kp LSHFT>
+                , <&macro_tap &kp U>
+                , <&macro_release &kp LSHFT &kp LCTRL>
+                , <&macro_tap &kp N1 &kp F &kp N6 &kp N0 &kp D>
                 , <&macro_tap &kp SPACE>
                 ;
         };
@@ -46,21 +61,6 @@
                 , <&macro_tap &kp SPACE>
                 ;
         };
-        /* ✨ */
-        km_sparkles: km_sparkles {
-            compatible = "zmk,behavior-macro";
-            display-name = "km: sparkles";
-            #binding-cells = <0>;
-            wait-ms = <8>;
-            tap-ms = <8>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LSHFT>
-                , <&macro_tap &kp U>
-                , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N2 &kp N7 &kp N2 &kp N8>
-                , <&macro_tap &kp SPACE>
-                ;
-        };
         /* 😊 */
         km_smile: km_smile {
             compatible = "zmk,behavior-macro";
@@ -73,6 +73,156 @@
                 , <&macro_tap &kp U>
                 , <&macro_release &kp LSHFT &kp LCTRL>
                 , <&macro_tap &kp N1 &kp F &kp N6 &kp N0 &kp A>
+                , <&macro_tap &kp SPACE>
+                ;
+        };
+        /* 😁 */
+        km_grin: km_grin {
+            compatible = "zmk,behavior-macro";
+            display-name = "km: grin";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_press &kp LCTRL &kp LSHFT>
+                , <&macro_tap &kp U>
+                , <&macro_release &kp LSHFT &kp LCTRL>
+                , <&macro_tap &kp N1 &kp F &kp N6 &kp N0 &kp N1>
+                , <&macro_tap &kp SPACE>
+                ;
+        };
+        /* 😉 */
+        km_wink: km_wink {
+            compatible = "zmk,behavior-macro";
+            display-name = "km: wink";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_press &kp LCTRL &kp LSHFT>
+                , <&macro_tap &kp U>
+                , <&macro_release &kp LSHFT &kp LCTRL>
+                , <&macro_tap &kp N1 &kp F &kp N6 &kp N0 &kp N9>
+                , <&macro_tap &kp SPACE>
+                ;
+        };
+        /* 🤣 */
+        km_rofl: km_rofl {
+            compatible = "zmk,behavior-macro";
+            display-name = "km: rofl";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_press &kp LCTRL &kp LSHFT>
+                , <&macro_tap &kp U>
+                , <&macro_release &kp LSHFT &kp LCTRL>
+                , <&macro_tap &kp N1 &kp F &kp N9 &kp N2 &kp N3>
+                , <&macro_tap &kp SPACE>
+                ;
+        };
+        /* 😏 */
+        km_smirk: km_smirk {
+            compatible = "zmk,behavior-macro";
+            display-name = "km: smirk";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_press &kp LCTRL &kp LSHFT>
+                , <&macro_tap &kp U>
+                , <&macro_release &kp LSHFT &kp LCTRL>
+                , <&macro_tap &kp N1 &kp F &kp N6 &kp N0 &kp F>
+                , <&macro_tap &kp SPACE>
+                ;
+        };
+        /* 😎 */
+        km_cool: km_cool {
+            compatible = "zmk,behavior-macro";
+            display-name = "km: cool";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_press &kp LCTRL &kp LSHFT>
+                , <&macro_tap &kp U>
+                , <&macro_release &kp LSHFT &kp LCTRL>
+                , <&macro_tap &kp N1 &kp F &kp N6 &kp N0 &kp E>
+                , <&macro_tap &kp SPACE>
+                ;
+        };
+        /* 🤗 */
+        km_hug: km_hug {
+            compatible = "zmk,behavior-macro";
+            display-name = "km: hug";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_press &kp LCTRL &kp LSHFT>
+                , <&macro_tap &kp U>
+                , <&macro_release &kp LSHFT &kp LCTRL>
+                , <&macro_tap &kp N1 &kp F &kp N9 &kp N1 &kp N7>
+                , <&macro_tap &kp SPACE>
+                ;
+        };
+        /* ✅ */
+        km_check: km_check {
+            compatible = "zmk,behavior-macro";
+            display-name = "km: check";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_press &kp LCTRL &kp LSHFT>
+                , <&macro_tap &kp U>
+                , <&macro_release &kp LSHFT &kp LCTRL>
+                , <&macro_tap &kp N2 &kp N7 &kp N0 &kp N5>
+                , <&macro_tap &kp SPACE>
+                ;
+        };
+        /* 🎉 */
+        km_tada: km_tada {
+            compatible = "zmk,behavior-macro";
+            display-name = "km: tada";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_press &kp LCTRL &kp LSHFT>
+                , <&macro_tap &kp U>
+                , <&macro_release &kp LSHFT &kp LCTRL>
+                , <&macro_tap &kp N1 &kp F &kp N3 &kp N8 &kp N9>
+                , <&macro_tap &kp SPACE>
+                ;
+        };
+        /* 🥳 */
+        km_party: km_party {
+            compatible = "zmk,behavior-macro";
+            display-name = "km: party";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_press &kp LCTRL &kp LSHFT>
+                , <&macro_tap &kp U>
+                , <&macro_release &kp LSHFT &kp LCTRL>
+                , <&macro_tap &kp N1 &kp F &kp N9 &kp N7 &kp N3>
+                , <&macro_tap &kp SPACE>
+                ;
+        };
+        /* 🔥 */
+        km_fire: km_fire {
+            compatible = "zmk,behavior-macro";
+            display-name = "km: fire";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_press &kp LCTRL &kp LSHFT>
+                , <&macro_tap &kp U>
+                , <&macro_release &kp LSHFT &kp LCTRL>
+                , <&macro_tap &kp N1 &kp F &kp N5 &kp N2 &kp N5>
                 , <&macro_tap &kp SPACE>
                 ;
         };
@@ -96,10 +246,10 @@
                 , <&macro_tap &kp SPACE>
                 ;
         };
-        /* 🥲 */
-        km_smile_tear: km_smile_tear {
+        /* 🤝 */
+        km_handshake: km_handshake {
             compatible = "zmk,behavior-macro";
-            display-name = "km: smile_tear";
+            display-name = "km: handshake";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -107,14 +257,14 @@
                 = <&macro_press &kp LCTRL &kp LSHFT>
                 , <&macro_tap &kp U>
                 , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N9 &kp N7 &kp N2>
+                , <&macro_tap &kp N1 &kp F &kp N9 &kp N1 &kp D>
                 , <&macro_tap &kp SPACE>
                 ;
         };
-        /* 😡 */
-        km_rage: km_rage {
+        /* ✨ */
+        km_sparkles: km_sparkles {
             compatible = "zmk,behavior-macro";
-            display-name = "km: rage";
+            display-name = "km: sparkles";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -122,7 +272,7 @@
                 = <&macro_press &kp LCTRL &kp LSHFT>
                 , <&macro_tap &kp U>
                 , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N6 &kp N2 &kp N1>
+                , <&macro_tap &kp N2 &kp N7 &kp N2 &kp N8>
                 , <&macro_tap &kp SPACE>
                 ;
         };
@@ -141,261 +291,6 @@
                 , <&macro_tap &kp SPACE>
                 ;
         };
-        /* 😭 */
-        km_sob: km_sob {
-            compatible = "zmk,behavior-macro";
-            display-name = "km: sob";
-            #binding-cells = <0>;
-            wait-ms = <8>;
-            tap-ms = <8>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LSHFT>
-                , <&macro_tap &kp U>
-                , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N6 &kp N2 &kp D>
-                , <&macro_tap &kp SPACE>
-                ;
-        };
-        /* 😢 */
-        km_cry: km_cry {
-            compatible = "zmk,behavior-macro";
-            display-name = "km: cry";
-            #binding-cells = <0>;
-            wait-ms = <8>;
-            tap-ms = <8>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LSHFT>
-                , <&macro_tap &kp U>
-                , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N6 &kp N2 &kp N2>
-                , <&macro_tap &kp SPACE>
-                ;
-        };
-        /* 🔥 */
-        km_fire: km_fire {
-            compatible = "zmk,behavior-macro";
-            display-name = "km: fire";
-            #binding-cells = <0>;
-            wait-ms = <8>;
-            tap-ms = <8>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LSHFT>
-                , <&macro_tap &kp U>
-                , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N5 &kp N2 &kp N5>
-                , <&macro_tap &kp SPACE>
-                ;
-        };
-        /* ✅ */
-        km_check: km_check {
-            compatible = "zmk,behavior-macro";
-            display-name = "km: check";
-            #binding-cells = <0>;
-            wait-ms = <8>;
-            tap-ms = <8>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LSHFT>
-                , <&macro_tap &kp U>
-                , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N2 &kp N7 &kp N0 &kp N5>
-                , <&macro_tap &kp SPACE>
-                ;
-        };
-        /* 😏 */
-        km_smirk: km_smirk {
-            compatible = "zmk,behavior-macro";
-            display-name = "km: smirk";
-            #binding-cells = <0>;
-            wait-ms = <8>;
-            tap-ms = <8>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LSHFT>
-                , <&macro_tap &kp U>
-                , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N6 &kp N0 &kp F>
-                , <&macro_tap &kp SPACE>
-                ;
-        };
-        /* 😍 */
-        km_heart_eyes: km_heart_eyes {
-            compatible = "zmk,behavior-macro";
-            display-name = "km: heart_eyes";
-            #binding-cells = <0>;
-            wait-ms = <8>;
-            tap-ms = <8>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LSHFT>
-                , <&macro_tap &kp U>
-                , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N6 &kp N0 &kp D>
-                , <&macro_tap &kp SPACE>
-                ;
-        };
-        /* 🤷 */
-        km_shrug: km_shrug {
-            compatible = "zmk,behavior-macro";
-            display-name = "km: shrug";
-            #binding-cells = <0>;
-            wait-ms = <8>;
-            tap-ms = <8>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LSHFT>
-                , <&macro_tap &kp U>
-                , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N9 &kp N3 &kp N7>
-                , <&macro_tap &kp SPACE>
-                ;
-        };
-        /* 😉 */
-        km_wink: km_wink {
-            compatible = "zmk,behavior-macro";
-            display-name = "km: wink";
-            #binding-cells = <0>;
-            wait-ms = <8>;
-            tap-ms = <8>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LSHFT>
-                , <&macro_tap &kp U>
-                , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N6 &kp N0 &kp N9>
-                , <&macro_tap &kp SPACE>
-                ;
-        };
-        /* 😁 */
-        km_grin: km_grin {
-            compatible = "zmk,behavior-macro";
-            display-name = "km: grin";
-            #binding-cells = <0>;
-            wait-ms = <8>;
-            tap-ms = <8>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LSHFT>
-                , <&macro_tap &kp U>
-                , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N6 &kp N0 &kp N1>
-                , <&macro_tap &kp SPACE>
-                ;
-        };
-        /* 🙄 */
-        km_eyeroll: km_eyeroll {
-            compatible = "zmk,behavior-macro";
-            display-name = "km: eyeroll";
-            #binding-cells = <0>;
-            wait-ms = <8>;
-            tap-ms = <8>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LSHFT>
-                , <&macro_tap &kp U>
-                , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N6 &kp N4 &kp N4>
-                , <&macro_tap &kp SPACE>
-                ;
-        };
-        /* 🤦 */
-        km_facepalm: km_facepalm {
-            compatible = "zmk,behavior-macro";
-            display-name = "km: facepalm";
-            #binding-cells = <0>;
-            wait-ms = <8>;
-            tap-ms = <8>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LSHFT>
-                , <&macro_tap &kp U>
-                , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N9 &kp N2 &kp N6>
-                , <&macro_tap &kp SPACE>
-                ;
-        };
-        /* 😐 */
-        km_neutral: km_neutral {
-            compatible = "zmk,behavior-macro";
-            display-name = "km: neutral";
-            #binding-cells = <0>;
-            wait-ms = <8>;
-            tap-ms = <8>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LSHFT>
-                , <&macro_tap &kp U>
-                , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N6 &kp N1 &kp N0>
-                , <&macro_tap &kp SPACE>
-                ;
-        };
-        /* 😱 */
-        km_scream: km_scream {
-            compatible = "zmk,behavior-macro";
-            display-name = "km: scream";
-            #binding-cells = <0>;
-            wait-ms = <8>;
-            tap-ms = <8>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LSHFT>
-                , <&macro_tap &kp U>
-                , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N6 &kp N3 &kp N1>
-                , <&macro_tap &kp SPACE>
-                ;
-        };
-        /* 🤔 */
-        km_thinking: km_thinking {
-            compatible = "zmk,behavior-macro";
-            display-name = "km: thinking";
-            #binding-cells = <0>;
-            wait-ms = <8>;
-            tap-ms = <8>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LSHFT>
-                , <&macro_tap &kp U>
-                , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N9 &kp N1 &kp N4>
-                , <&macro_tap &kp SPACE>
-                ;
-        };
-        /* ❌ */
-        km_cross: km_cross {
-            compatible = "zmk,behavior-macro";
-            display-name = "km: cross";
-            #binding-cells = <0>;
-            wait-ms = <8>;
-            tap-ms = <8>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LSHFT>
-                , <&macro_tap &kp U>
-                , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N2 &kp N7 &kp N4 &kp C>
-                , <&macro_tap &kp SPACE>
-                ;
-        };
-        /* 🎉 */
-        km_tada: km_tada {
-            compatible = "zmk,behavior-macro";
-            display-name = "km: tada";
-            #binding-cells = <0>;
-            wait-ms = <8>;
-            tap-ms = <8>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LSHFT>
-                , <&macro_tap &kp U>
-                , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N3 &kp N8 &kp N9>
-                , <&macro_tap &kp SPACE>
-                ;
-        };
-        /* 😘 */
-        km_kiss: km_kiss {
-            compatible = "zmk,behavior-macro";
-            display-name = "km: kiss";
-            #binding-cells = <0>;
-            wait-ms = <8>;
-            tap-ms = <8>;
-            bindings
-                = <&macro_press &kp LCTRL &kp LSHFT>
-                , <&macro_tap &kp U>
-                , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N6 &kp N1 &kp N8>
-                , <&macro_tap &kp SPACE>
-                ;
-        };
         /* 👌 */
         km_ok: km_ok {
             compatible = "zmk,behavior-macro";
@@ -411,10 +306,10 @@
                 , <&macro_tap &kp SPACE>
                 ;
         };
-        /* 👏 */
-        km_clap: km_clap {
+        /* 👍 */
+        km_thumbsup: km_thumbsup {
             compatible = "zmk,behavior-macro";
-            display-name = "km: clap";
+            display-name = "km: thumbsup";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -422,14 +317,14 @@
                 = <&macro_press &kp LCTRL &kp LSHFT>
                 , <&macro_tap &kp U>
                 , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N4 &kp N4 &kp F>
+                , <&macro_tap &kp N1 &kp F &kp N4 &kp N4 &kp D>
                 , <&macro_tap &kp SPACE>
                 ;
         };
-        /* 🤝 */
-        km_handshake: km_handshake {
+        /* 👀 */
+        km_eyes: km_eyes {
             compatible = "zmk,behavior-macro";
-            display-name = "km: handshake";
+            display-name = "km: eyes";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -437,7 +332,7 @@
                 = <&macro_press &kp LCTRL &kp LSHFT>
                 , <&macro_tap &kp U>
                 , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N9 &kp N1 &kp D>
+                , <&macro_tap &kp N1 &kp F &kp N4 &kp N4 &kp N0>
                 , <&macro_tap &kp SPACE>
                 ;
         };
@@ -456,6 +351,96 @@
                 , <&macro_tap &kp SPACE>
                 ;
         };
+        /* 👏 */
+        km_clap: km_clap {
+            compatible = "zmk,behavior-macro";
+            display-name = "km: clap";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_press &kp LCTRL &kp LSHFT>
+                , <&macro_tap &kp U>
+                , <&macro_release &kp LSHFT &kp LCTRL>
+                , <&macro_tap &kp N1 &kp F &kp N4 &kp N4 &kp F>
+                , <&macro_tap &kp SPACE>
+                ;
+        };
+        /* 😐 */
+        km_neutral: km_neutral {
+            compatible = "zmk,behavior-macro";
+            display-name = "km: neutral";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_press &kp LCTRL &kp LSHFT>
+                , <&macro_tap &kp U>
+                , <&macro_release &kp LSHFT &kp LCTRL>
+                , <&macro_tap &kp N1 &kp F &kp N6 &kp N1 &kp N0>
+                , <&macro_tap &kp SPACE>
+                ;
+        };
+        /* 🙄 */
+        km_eyeroll: km_eyeroll {
+            compatible = "zmk,behavior-macro";
+            display-name = "km: eyeroll";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_press &kp LCTRL &kp LSHFT>
+                , <&macro_tap &kp U>
+                , <&macro_release &kp LSHFT &kp LCTRL>
+                , <&macro_tap &kp N1 &kp F &kp N6 &kp N4 &kp N4>
+                , <&macro_tap &kp SPACE>
+                ;
+        };
+        /* 🤷 */
+        km_shrug: km_shrug {
+            compatible = "zmk,behavior-macro";
+            display-name = "km: shrug";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_press &kp LCTRL &kp LSHFT>
+                , <&macro_tap &kp U>
+                , <&macro_release &kp LSHFT &kp LCTRL>
+                , <&macro_tap &kp N1 &kp F &kp N9 &kp N3 &kp N7>
+                , <&macro_tap &kp SPACE>
+                ;
+        };
+        /* 🤔 */
+        km_thinking: km_thinking {
+            compatible = "zmk,behavior-macro";
+            display-name = "km: thinking";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_press &kp LCTRL &kp LSHFT>
+                , <&macro_tap &kp U>
+                , <&macro_release &kp LSHFT &kp LCTRL>
+                , <&macro_tap &kp N1 &kp F &kp N9 &kp N1 &kp N4>
+                , <&macro_tap &kp SPACE>
+                ;
+        };
+        /* 🤦 */
+        km_facepalm: km_facepalm {
+            compatible = "zmk,behavior-macro";
+            display-name = "km: facepalm";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_press &kp LCTRL &kp LSHFT>
+                , <&macro_tap &kp U>
+                , <&macro_release &kp LSHFT &kp LCTRL>
+                , <&macro_tap &kp N1 &kp F &kp N9 &kp N2 &kp N6>
+                , <&macro_tap &kp SPACE>
+                ;
+        };
         /* 😅 */
         km_sweat_smile: km_sweat_smile {
             compatible = "zmk,behavior-macro";
@@ -471,10 +456,10 @@
                 , <&macro_tap &kp SPACE>
                 ;
         };
-        /* 🤣 */
-        km_rofl: km_rofl {
+        /* 🥲 */
+        km_smile_tear: km_smile_tear {
             compatible = "zmk,behavior-macro";
-            display-name = "km: rofl";
+            display-name = "km: smile_tear";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -482,14 +467,14 @@
                 = <&macro_press &kp LCTRL &kp LSHFT>
                 , <&macro_tap &kp U>
                 , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N9 &kp N2 &kp N3>
+                , <&macro_tap &kp N1 &kp F &kp N9 &kp N7 &kp N2>
                 , <&macro_tap &kp SPACE>
                 ;
         };
-        /* 😎 */
-        km_cool: km_cool {
+        /* 😢 */
+        km_cry: km_cry {
             compatible = "zmk,behavior-macro";
-            display-name = "km: cool";
+            display-name = "km: cry";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -497,14 +482,14 @@
                 = <&macro_press &kp LCTRL &kp LSHFT>
                 , <&macro_tap &kp U>
                 , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N6 &kp N0 &kp E>
+                , <&macro_tap &kp N1 &kp F &kp N6 &kp N2 &kp N2>
                 , <&macro_tap &kp SPACE>
                 ;
         };
-        /* 🥳 */
-        km_party: km_party {
+        /* 😭 */
+        km_sob: km_sob {
             compatible = "zmk,behavior-macro";
-            display-name = "km: party";
+            display-name = "km: sob";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -512,14 +497,14 @@
                 = <&macro_press &kp LCTRL &kp LSHFT>
                 , <&macro_tap &kp U>
                 , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N9 &kp N7 &kp N3>
+                , <&macro_tap &kp N1 &kp F &kp N6 &kp N2 &kp D>
                 , <&macro_tap &kp SPACE>
                 ;
         };
-        /* 👀 */
-        km_eyes: km_eyes {
+        /* 😱 */
+        km_scream: km_scream {
             compatible = "zmk,behavior-macro";
-            display-name = "km: eyes";
+            display-name = "km: scream";
             #binding-cells = <0>;
             wait-ms = <8>;
             tap-ms = <8>;
@@ -527,7 +512,22 @@
                 = <&macro_press &kp LCTRL &kp LSHFT>
                 , <&macro_tap &kp U>
                 , <&macro_release &kp LSHFT &kp LCTRL>
-                , <&macro_tap &kp N1 &kp F &kp N4 &kp N4 &kp N0>
+                , <&macro_tap &kp N1 &kp F &kp N6 &kp N3 &kp N1>
+                , <&macro_tap &kp SPACE>
+                ;
+        };
+        /* 😡 */
+        km_rage: km_rage {
+            compatible = "zmk,behavior-macro";
+            display-name = "km: rage";
+            #binding-cells = <0>;
+            wait-ms = <8>;
+            tap-ms = <8>;
+            bindings
+                = <&macro_press &kp LCTRL &kp LSHFT>
+                , <&macro_tap &kp U>
+                , <&macro_release &kp LSHFT &kp LCTRL>
+                , <&macro_tap &kp N1 &kp F &kp N6 &kp N2 &kp N1>
                 , <&macro_tap &kp SPACE>
                 ;
         };
