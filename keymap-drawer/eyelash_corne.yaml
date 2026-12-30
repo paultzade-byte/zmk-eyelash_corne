@@ -297,8 +297,8 @@ layers:
   CYR_S:
   - {t: AltGr+Sft+3, s: AltGr+Sft+#}
   - Gui+HOME
-  - Alt+$$mdi:arrow-left-bold$$
-  - Alt+$$mdi:arrow-right-bold$$
+  - '&ua_at'
+  - '&ua_hash'
   - Gui+END
   - {t: ']', s: '}'}
   - {t: '$$mdi:transfer$$', type: trans}
