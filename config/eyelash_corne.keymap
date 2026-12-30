@@ -138,6 +138,27 @@
             bindings = <&to L_GRAPH>, <&kp LA(SPACE)>;
         };
 
+        /* @ і # у кирилиці: в xkb ua їх немає навіть на AltGr, тож макрос на мить
+         * перемикає мову ОС (Alt+Space), друкує символ і повертає мову. Шар CYR
+         * не чіпає. Якщо мова ОС і шар розійшлись, вийде " або №. 2026-12-31. */
+        ua_at: ua_at {
+            compatible = "zmk,behavior-macro";
+            display-name = "UA at";
+            #binding-cells = <0>;
+            wait-ms = <20>;
+            tap-ms = <10>;
+            bindings = <&kp LA(SPACE)>, <&kp LS(N2)>, <&kp LA(SPACE)>;
+        };
+
+        ua_hash: ua_hash {
+            compatible = "zmk,behavior-macro";
+            display-name = "UA hash";
+            #binding-cells = <0>;
+            wait-ms = <20>;
+            tap-ms = <10>;
+            bindings = <&kp LA(SPACE)>, <&kp LS(N3)>, <&kp LA(SPACE)>;
+        };
+
         /* Шар BT: дія + вихід із шару (&tog L_BT), тож клавіатура
          * повертається на той шар, з якого прийшли (GRAPH чи CYR). 2026-12-05. */
         bt_go: bt_select_exit {
@@ -264,7 +285,7 @@
         layer_cyr_s {
             display-name = "CYR_S";
             bindings = <
-                /* верх */ &kp RA(LS(N3))  &kp LG(HOME)  &kp LA(LEFT)  &kp LA(RIGHT)  &kp LG(END)  &kp RBKT  &trans  &kp KP_SLASH  &kp N7  &kp N8  &kp N9  &kp RA(MINUS)  &kp RET
+                /* верх */ &kp RA(LS(N3))  &kp LG(HOME)  &ua_at  &ua_hash  &kp LG(END)  &kp RBKT  &trans  &kp KP_SLASH  &kp N7  &kp N8  &kp N9  &kp RA(MINUS)  &kp RET
                 /* дім */ &kp NUBS  &kp RA(N6)  &kp LS(N9)  &hml LSHFT LS(N0)  &kp RA(N7)  &kp BSLH  &trans  &trans  &trans  &kp MINUS  &kp N4  &hmr RSHFT N5  &kp N6  &kp EQUAL  &kp LSHFT
                 /* низ */ &kp RA(COMMA)  &kp RA(LS(N9))  &kp RA(N9)  &kp RA(N0)  &kp RA(LS(N0))  &kp RA(DOT)  &trans  &trans  &kp N0  &kp N1  &kp N2  &kp N3  &kp FSLH  &kp LS(N2)
                 /* тхамби */ &mt LCTRL LA(LS(LEFT))  &kp BSPC  &mt LGUI TAB  &kp LCTRL  &kp K_APP  &kp LA(LS(RIGHT))
